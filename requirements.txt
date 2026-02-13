@@ -1,0 +1,7 @@
+streamlit
+pandas
+google-genai
+openai
+python-dotenv
+requests
+streamlit-cookies-manager
