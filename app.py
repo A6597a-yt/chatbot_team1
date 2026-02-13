@@ -75,6 +75,8 @@ with st.sidebar:
             cookies["user_id"] = ""
             cookies.save()
             
+            time.sleep(0.5)
+
             # 2. 카카오 로그아웃 URL로 이동 (Streamlit Link 방식 사용 불가 -> JS나 마크다운 활용)
             logout_url = ctrl.get_kakao_logout_url()
             st.markdown(f"<meta http-equiv='refresh' content='0; url={logout_url}'>", unsafe_allow_html=True)

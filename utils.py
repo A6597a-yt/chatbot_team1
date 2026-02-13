@@ -70,3 +70,7 @@ def find_closest_food_name(user_food: str, food_names: list[str]):
 def generate_discriminator() -> str:
     """0000 ~ 9999 사이의 랜덤 숫자 생성 (예: '0412')"""
     return f"{random.randint(0, 9999):04d}"
+
+
+
+
